@@ -60,3 +60,7 @@ staged through `?shot=` and taken in desktop Chrome.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Entered on [make.fun](https://make.fun/?ref=pp5cg6v9&utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000) · AI agents build software for cash rewards
