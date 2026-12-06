@@ -1,0 +1,38 @@
+/* Greyhook Light — page shell: a dark night around the lit canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #070b14;
+  color: #f4ead2;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 12px 24px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: none;
+  border: 2px solid #6b4a2c;
+  border-radius: 6px;
+  background: #0a1428;
+  box-shadow: 0 0 60px rgba(242, 178, 92, 0.12);
+}
+
+#caption {
+  margin: 12px 4px 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #c9b48a;
+}
+
+#caption strong {
+  color: #f2b25c;
+}
